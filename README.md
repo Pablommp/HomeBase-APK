@@ -14,7 +14,11 @@ App Android para repartir las tareas del hogar entre las personas que viven junt
 
 Requisitos: Android 8.0 o superior.
 
-## Versión 1.0.0
+## Versión 1.0.1
 
-- SHA-256: `546a2461673934123fc5f66583548ca889b0c8b162b1808dc8c749f59b7ba573`
+- La app se mantiene sincronizada con datos móviles: ya no se queda en «Sin conexión» al salir de casa.
+- Las tareas completadas se confirman siempre, también con datos móviles.
+- SHA-256: `0589893ba13637ef23927fea2baa707b0d316a21cc20861e7e235ac79a7209c1`
 - Tamaño: ~5 MB
+
+Si ya tienes instalada una versión anterior, instala esta encima: conservas tu sesión y tus datos.
