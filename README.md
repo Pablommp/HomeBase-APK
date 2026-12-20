@@ -14,6 +14,16 @@ App Android para repartir las tareas del hogar entre las personas que viven junt
 
 Requisitos: Android 8.0 o superior.
 
+## Versión 1.1.0
+
+- **Gastos compartidos**: apunta la compra y otros gastos de la casa, se dividen a partes iguales y la app calcula quién debe a quién y cómo quedar en paz.
+- **No estoy en casa**: márcalo cuando te vayas; tus tareas pueden quedar libres o cancelarse, las recurrentes que te toquen salen libres y no recibes recordatorios.
+- Desde el detalle de una tarea tuya puedes dejarla libre o cancelarla.
+- SHA-256: `7e3dac5cab15b1bfd95277f8fbdbb71004a56b7ba206be88d39c0e4315ce01e5`
+- Tamaño: ~5 MB
+
+Si ya tienes instalada una versión anterior, instala esta encima: conservas tu sesión y tus datos.
+
 ## Versión 1.0.1
 
 - La app se mantiene sincronizada con datos móviles: ya no se queda en «Sin conexión» al salir de casa.
